@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Large pretrained and locally trained model weights.
+pretrained_models/*.pt
+models/
+figures/
